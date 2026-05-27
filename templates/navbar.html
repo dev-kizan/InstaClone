@@ -1,0 +1,63 @@
+<nav>
+    <div class="navbar">
+        <div class="instagram-text-logo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Instagram_logo.svg/1280px-Instagram_logo.svg.png" alt="Instagram-logo" id="white-color" decoding="async">
+        </div>
+        <div class="sub-section">
+            <i class="fa-solid fa-house"></i>
+            <a href="#">Home</a>
+        </div>
+        <div class="sub-section">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <a href="#">Search</a>
+        </div>
+        <div class="sub-section">
+            <i class="fa-regular fa-compass"></i>
+            <a href="#">Explore</a>
+        </div>
+        <div class="sub-section">
+            <i class="fa-regular fa-message"></i>
+            <a href="#">Messages</a>
+        </div>
+        <div class="sub-section" id="hidden2">
+            <i class="fa-regular fa-heart"></i>
+            <a href="#">Notification</a>
+        </div>
+        <div class="sub-section" id="hidden1">
+            <i class="fa-regular fa-square-plus"></i>
+            <a href="{% url 'newpost' %}">Create</a>
+        </div>
+        <div class="sub-section">
+            <div class="profile-img">
+                <img src="https://images.unsplash.com/photo-1542178243-bc20204b769f?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="profile-picture">
+            </div>
+            <a href="#">Profile</a>
+        </div>
+        <div class="sub-section hide-thread" style=" position: absolute; bottom: 70px; width: 92%;">
+            <i class="fa-brands fa-threads"></i>
+            <a href="https://www.threads.net" target="_blank" rel="noopener noreferrer">Threads</a>
+        </div>
+        <!-- id= " hidden" -->
+        <div class="sub-section hide-more" id="more-options" style=" position: absolute; bottom: 20px; width: 92%; ">
+            <i class="fa-solid fa-bars"></i>
+            <a href="#" id="">More</a>
+        </div>
+        
+        <div class="popup-menu" id="popup-menu">
+            <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+            <a href="#"><i class="fa-solid fa-file-waveform"></i> Your activity</a>
+            <a href="#"><i class="fa-regular fa-bookmark"></i> Saved</a>
+            <a href="#" id="clicked"><i class="fa-regular fa-moon"></i> Switch appearance</a>
+            <a href="#"><i class="fa-solid fa-triangle-exclamation"></i> Report a problem</a>
+            <div class="line-gap" style="height: 6px; background-color: #5555554d; margin: 0 -8px;"></div>
+            <a href="#">Switch account</a>
+            <hr style="margin: 0 -10px; background-color: #5555554d;">
+            {% if request.user.is_authenticated %}
+                <a href="{% url 'logout' %}">Log out</a>
+            {% else %}
+                <a href="{% url 'login' %}">Login</a>
+            {% endif %}
+        </div>
+    
+    </div>
+</nav>

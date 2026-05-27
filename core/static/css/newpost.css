@@ -1,0 +1,73 @@
+/* Styling for the create post section */
+.create-post-section {
+    margin-left: 450px;
+    margin-top: 150px;
+    width: 50%;
+}
+
+.create-post-section h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.create-post-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Styling for the post thoughts textarea */
+.create-post-form .post-thoughts {
+    display: flex;
+    flex-direction: column;
+}
+
+.create-post-form .post-thoughts label {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.create-post-form .post-thoughts textarea {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+}
+
+/* Styling for the image upload input */
+.create-post-form .post-image {
+    display: flex;
+    flex-direction: column;
+}
+
+.create-post-form .post-image label {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.create-post-form .post-image input {
+    padding: 5px;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+}
+
+/* Styling for the submit button */
+.create-post-form .post-submit {
+    display: flex;
+    justify-content: center;
+}
+
+.create-post-form .post-submit button {
+    padding: 10px 20px;
+    background-color: #3897f0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.create-post-form .post-submit button:hover {
+    background-color: #287bcf;
+}

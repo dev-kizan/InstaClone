@@ -1,0 +1,277 @@
+{% extends "base.html" %}
+{% load static %}
+{% load custom_tags %}
+
+
+{% block title %}
+Instagram Clone | Home Page
+{% endblock title %}
+
+{% block content %}
+
+    <div class="container">
+        {% include 'navbar.html' %}
+        <!-- content Section -->
+        <div class="middle-section">
+            <div class="post-section">
+                <div class="nav-hidden">
+                    <div class="nav-hidden-logo" id="white-2color">
+                        <img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Instagram_logo.svg/1280px-Instagram_logo.svg.png" alt="instagram-text-logo">
+                    </div>
+                    <div class="nav-hide-2">
+                        <i class="fa-regular fa-heart"></i>
+                        <i class="fa-regular fa-paper-plane"></i>
+                    </div>
+                </div>
+                <div class="story-section">
+                    <div class="story">
+                        <div class="story-image">
+                            <img src="https://images.unsplash.com/photo-1512288094938-363287817259?q=80&w=1972&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="story-thumbnail">
+                        </div>
+                        <span>Keith Bauch</span>
+                    </div>
+                    <div class="story">
+                        <div class="story-image">
+                            <img src="https://images.unsplash.com/photo-1579463148228-138296ac3b98?q=80&w=2020&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="story-thumbnail">
+                        </div>
+                        <span>Samir Fritsch</span>
+                    </div>
+                    <div class="story" id="story-2">
+                        <div class="story-image">
+                            <img src="https://images.unsplash.com/photo-1581456495146-65a71b2c8e52?q=80&w=1972&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="story-thumbnail">
+                        </div>
+                        <span>Pamela Nader</span>
+                    </div>
+                    <div class="story" id="story-3">
+                        <div class="story-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1664303349447-dbec6205a7b5?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="story-thumbnail">
+                        </div>
+                        <span>Maida Conn</span>
+                    </div>
+                    <div class="story" id="story-4">
+                        <div class="story-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1726736453890-10a0b2b79923?q=80&w=1976&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="story-thumbnail">
+                        </div>
+                        <span>Ottis Goyette III</span>
+                    </div>
+                    <div class="story" id="story-5">
+                        <div class="story-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1661604303405-ddd87f05298d?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="story-thumbnail">
+                        </div>
+                        <span>Katelin Kessler</span>
+                    </div>
+                    <div class="story" id="story-6">
+                        <div class="story-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1661963789382-e6fc547f967e?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="story-thumbnail">
+                        </div>
+                        <span>Dillan Crona</span>
+                    </div>
+                    <div class="story" id="story-7">
+                        <div class="story-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1664297507357-6062ff5b63d6?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="story-thumbnail">
+                        </div>
+                        <span>Brady Zulauf</span>
+                    </div>
+                </div>
+                <div class="post-main">
+                    <div class="post-header">
+                        <div class="post-left-header">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="post-1">
+                            </div>
+                            <p class="post-username">
+                                Lady Gaga
+                            </p>
+                            <i class="fa-regular fa-circle-check" style="color: #74C0FC;"></i>
+                            <span class="one-day"> . 5d</span>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                    <div class="post-main-image">
+                        <img src="https://images.unsplash.com/photo-1723527254498-902eb5760501?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="post-1-image">
+                    </div>
+                    <div class="post-footer">
+                        <div class="post-footer-left">
+                            <i class="fa-regular fa-heart"></i>
+                            <i class="fa-regular fa-message"></i>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </div>
+                        <i class="fa-regular fa-bookmark"></i>
+                    </div>
+                    <div class="description">
+                        <p class="post-liked">Liked by sarasshree and others</p>
+                        <p class="title"><span>Cardi B </span> monsoon fury rained havoc in various parts of himachal pradesh this year with the death toll crossing 260. the rains... <br>more </p>
+                        <p class="comments">View all comments</p>
+                    </div>
+                </div>
+                <!-- post - 2 -->
+                {% for post in posts %}
+                <div class="post-main">
+                    <div class="post-header">
+                        <div class="post-left-header">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1566753323558-f4e0952af115?q=80&w=1921&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="post-2">
+                            </div>
+                            <p class="post-username">
+                                {{ request.user.username }}
+                            </p>
+                            <img src="https://cdn-icons-png.flaticon.com/128/7641/7641727.png" alt="" style="width: 16px">
+                            <i class="fa-solid fa-circle" style="display: flex; font-size: 5px; align-items: center; align-content: center; flex-wrap: wrap; color: #a8a8a8;"></i>
+                            <span class="one-day"> {{ post.created_at|time_since_custom }} </span>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                    <div class="post-main-image">
+                        <img src="{{ post.post_image.url }}" alt="post-image">
+                    </div>
+                    <div class="post-footer">
+                        <div class="post-footer-left">
+                            <form method="POST" action="{% url 'like_post' post.id %}">
+                                {% csrf_token %}
+                                <button type="submit" style="all: unset; display: inline-flex; align-items: center;
+                                cursor: pointer;" >
+                                    {% if request.user in post.likes.all %}
+                                        <i class="fa-solid fa-heart" style="color: #ed0c0c;"></i>
+                                    {% else %}
+                                        <i class="fa-regular fa-heart" ></i>
+                                    {% endif %}
+                                </button>
+                            </form>
+                            <i class="fa-regular fa-message"></i>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </div>
+                        <i class="fa-regular fa-bookmark"></i>
+                    </div>
+                    <div class="description">
+                        <p class="post-liked">
+                            <span id="likes-{{ post.id }}">{{ post.likes.count }}</span> Likes
+                        </p>
+                        <p class="title"><span>{{ request.user.username }}</span> {{ post.thoughts }}... <br>more </p>
+                        <p class="comments">View all comments</p>
+                    </div>
+                </div>
+                {% endfor %}
+                <!-- post - 3 -->
+                {% comment %} <div class="post-main">
+                    <div class="post-header">
+                        <div class="post-left-header">
+                            <div class="post-image">
+                                <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="post-2">
+                            </div>
+                            <p class="post-username">
+                                Lady Gaga
+                            </p>
+                            <i class="fa-regular fa-circle-check" style="color: #74C0FC;"></i>
+                            <span class="one-day"> . 5d</span>
+                        </div>
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+                    <div class="post-main-image">
+                        <img src="https://plus.unsplash.com/premium_photo-1742082371099-aa9bec9f0b07?q=80&w=1952&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="post-3-image">
+                    </div>
+                    <div class="post-footer">
+                        <div class="post-footer-left">
+                            <i class="fa-regular fa-heart"></i>
+                            <i class="fa-regular fa-message"></i>
+                            <i class="fa-regular fa-paper-plane"></i>
+                        </div>
+                        <i class="fa-regular fa-bookmark"></i>
+                    </div>
+                    <div class="description">
+                        <p class="post-liked">Liked by sarasshree and others</p>
+                        <p class="title"><span>Cardi B </span> monsoon fury rained havoc in various parts of himachal pradesh this year with the death toll crossing 260. the rains... <br>more </p>
+                        <p class="comments">View all comments</p>
+                    </div>
+                </div> {% endcomment %}
+            </div>
+            <div class="follow-section">
+                <div class="profile-follow profile-follow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img src="{{ post.user.userprofile.profile_img.url }}" alt="Profile Image">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">
+                                {{ request.user.username }}
+                            </p>
+                            <p class="profile-name">
+                                {% if request.user.is_superuser %}
+                                    Superuser
+                                {% elif request.user.is_staff %}
+                                    Regular User
+                                {% endif %}
+                            </p>
+                        </div>
+                    </div>
+                    <a href="{% url 'login' %}" class="follow">switch</a>
+                </div>
+                <div class="suggestion-follow">
+                    <p class="suggestion">suggested for you</p>
+                    <a href="#" class="see-all">see all</a>
+                </div>
+                <div class="profile-follow profile-follow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img src="https://images.unsplash.com/photo-1651684215020-f7a5b6610f23?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="user-image">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">Emanuel Nicolas</p>
+                            <p class="profile-name">followed by Daniela Reynolds + 2 more</p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">Follow</a>
+                </div>
+                <div class="profile-follow profile-follow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img src="https://images.unsplash.com/photo-1534008757030-27299c4371b6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="user-image">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">Marcel Kris</p>
+                            <p class="profile-name">Suggested for you</p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">Follow</a>
+                </div>
+                <div class="profile-follow profile-follow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img src="https://images.unsplash.com/photo-1474176857210-7287d38d27c6?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="user-image">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">Jayden Walter</p>
+                            <p class="profile-name">Suggested for you</p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">Follow</a>
+                </div>
+                <div class="profile-follow profile-follow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="user-image">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">Orland Morar</p>
+                            <p class="profile-name">New to instagram</p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">Follow</a>
+                </div>
+                <div class="profile-follow profile-follow-hovering">
+                    <div class="profile-follow-left">
+                        <div class="profile-follow-image">
+                            <img src="https://images.unsplash.com/photo-1611403119860-57c4937ef987?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="user-image">
+                        </div>
+                        <div class="profile-follow-content">
+                            <p class="profile-id">Jaylon Mertz</p>
+                            <p class="profile-name">New to instagram</p>
+                        </div>
+                    </div>
+                    <a href="#" class="follow">Follow</a>
+                </div>
+                <p class="copyright"><i class="fa-regular fa-copyright"></i> 2025 Instagram from Meta</p>
+            </div>
+        </div>
+    </div>
+
+{% endblock content %}

@@ -1,0 +1,26 @@
+{% load static %}
+<link rel="stylesheet" href="{% static "css/newpost.css" %}">
+
+{% comment %} {% block title %}Create New Post{% endblock title %} {% endcomment %}
+
+{% block content %}
+
+<section class="create-post-section">
+    <center><h1>Create New Post</h1></center>
+    <form action="{% url 'newpost' %}" method="POST" enctype="multipart/form-data" class="create-post-form">
+        {% csrf_token %}
+        <div class="post-thoughts">
+            <label for="thoughts">Thoughts:</label>
+            <textarea name="thoughts" id="thoughts" required></textarea>
+        </div>
+        <div class="post-image">
+            <label for="post_img">Image:</label>
+            <input type="file" name="post_img" id="post_img" required>
+        </div>
+        <div class="post-submit">
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</section>
+
+{% endblock content %}
